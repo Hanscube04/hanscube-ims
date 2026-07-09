@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="40" viewBox="0 0 160 40">
+  <rect width="160" height="40" rx="8" fill="#1e2a3a"/>
+  <text x="10" y="27" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="700" fill="#ffffff">
+    <tspan fill="#4a9eff">Hans</tspan><tspan fill="#ffffff">cube</tspan>
+    <tspan font-size="11" fill="#94a3b8" dx="4">IMS</tspan>
+  </text>
+</svg>
